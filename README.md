@@ -1,2 +1,3 @@
-# Server-Setup
-Various scripts for a server setup
+# Server Setup
+
+Various scripts to quickly setup a VPS server.
