@@ -8,7 +8,7 @@ Folder:
 sudo mkdir -p /var/www/website
 ```
 
-``` sudo nano /etc/apache2/sites-available/website.conf`:
+```sudo nano /etc/apache2/sites-available/website.conf```
 
 Paste:
 
@@ -36,3 +36,5 @@ sudo a2ensite website
 sudo apache2ctl configtest && sudo systemctl reload apache2
 sudo certbot --apache -d example.com -d www.example.com
 ```
+
+Finally, ```sudo chown -R <username>:www-data /var/www/subdomain```
